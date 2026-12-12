@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mr2007virk.github.io/sitemap.xml
